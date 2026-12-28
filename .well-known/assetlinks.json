@@ -14,5 +14,13 @@
       "package_name": "io.github.wiringstudio.poskasir",
       "sha256_cert_fingerprints": ["DF:0F:6C:9D:C8:CF:29:B4:5C:CF:51:8C:50:29:3C:59:C4:4F:9B:26:BF:64:97:99:C5:A6:8E:40:80:F3:68:FE"]
     }
-  }
+  },
+  {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.wiringstudio.watermarkktp",
+        "sha256_cert_fingerprints": ["D4:DE:19:45:1C:85:37:60:94:38:16:4C:FF:05:B7:2D:E5:3A:B6:7F:90:0D:6C:86:C6:37:CF:55:C4:94:49:4C"]
+      }
+    }
 ]
