@@ -22,5 +22,13 @@
         "package_name": "io.github.wiringstudio.watermarkktp",
         "sha256_cert_fingerprints": ["D4:DE:19:45:1C:85:37:60:94:38:16:4C:FF:05:B7:2D:E5:3A:B6:7F:90:0D:6C:86:C6:37:CF:55:C4:94:49:4C"]
       }
+    },
+  {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.wiringstudio.beme",
+        "sha256_cert_fingerprints": ["0B:51:A9:17:97:90:10:FC:2F:29:D9:98:6D:59:4E:41:E0:A2:17:06:2D:DF:86:EE:0B:82:92:0F:ED:F9:9A:F0"]
+      }
     }
 ]
